@@ -8,6 +8,8 @@ import { getFeaturedProducts } from "@/lib/repositories/products";
 
 const HOME_PRODUCTS_LIMIT = 9;
 
+export const dynamic = "force-dynamic";
+
 export default async function HomePage() {
   const [categories, products] = await Promise.all([
     getCategories(),
